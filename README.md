@@ -1,7 +1,10 @@
-# Route Reel
+# Journey Animation
 
 Draw a route from A to B with stops, snapped to the road network per travel
-mode, then replay the trip as an animated slideshow.
+mode, then replay the trip as an animated slideshow. The app calls itself
+**Route Reel**.
+
+**Live:** <https://firestone82.github.io/journey-animation/>
 
 ## Run it
 
@@ -71,7 +74,7 @@ openrouteservice with an API key — only the `serviceUrl` values change.
 `.github/workflows/ci.yml`:
 
 - **lint + build** on every push and pull request
-- **deploy to GitHub Pages** on pushes to `main` (set Pages source to
+- **deploy to GitHub Pages** on pushes to `master` (set Pages source to
   "GitHub Actions" in the repo settings once)
 - **GitHub Release** with a zipped build when you push a `v*` tag
 
@@ -86,3 +89,7 @@ visitor consumes their own rate limit — there's no backend to share.
   pattern with LRM).
 - Waypoints are unnamed (Start / Stop n / Finish). Reverse geocoding would
   need a Nominatim or commercial geocoder call per point.
+
+## License
+
+[MIT](LICENSE)
